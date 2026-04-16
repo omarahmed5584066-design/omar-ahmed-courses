@@ -1,0 +1,55 @@
+:root {
+    --primary-color: #000000;
+    --secondary-color: #3498db;
+    --accent-color: #e15444;
+    --bg-color: #234795;
+    --text-color: #0b0a0a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+
+header { background: var(--primary-color); color: white; padding: 1rem; text-align: center; }
+
+nav { background: #e3e5e7; padding: 0.5rem; position: sticky; top: 0; z-index: 1000; }
+
+nav ul { list-style: none; display: flex; justify-content: center; }
+
+nav ul li { margin: 0 15px; }
+
+nav ul li a { color: white; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+
+nav ul li a:hover { color: var(--secondary-color); }
+
+main { padding: 2rem; max-width: 1000px; margin: auto; min-height: 80vh; }
+
+section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+
+footer { background: var(--primary-color); color: white; text-align: center; padding: 1rem; margin-top: 20px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+
+table th, table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+
+table th { background-color: var(--secondary-color); color: white; }
+
+table tr:nth-child(even) { background-color: #f2f2f2; }
+
+table tr:hover { background-color: #ddd; transition: 0.3s; }
+
+form { display: flex; flex-direction: column; }
+
+label { margin-top: 10px; font-weight: bold; }
+
+input, textarea { padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+
+button { margin-top: 20px; padding: 10px; background: var(--secondary-color); color: white; border: none; border-radius: 4px; cursor: pointer; transition: background 0.3s; }
+
+button:hover { background: #2980b9; }
+
+@media (max-width: 600px) {
+    nav ul { flex-direction: column; align-items: center; }
+    nav ul li { margin: 5px 0; }
+    table { font-size: 14px; }
+}
